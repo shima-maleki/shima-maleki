@@ -1,95 +1,82 @@
 # Shima Maleki
 
-### AI Engineering | Generative AI | Agentic AI | LLM Applications
+### AI Engineer | Generative AI · Agentic AI · Machine Learning
 
-MSc Applied Artificial Intelligence — Cranfield University  
-United Kingdom | Open to Junior and Graduate AI Engineering roles
+**MSc Applied Artificial Intelligence — Cranfield University | MBA**
 
-## About Me
+United Kingdom · Open to Junior and Graduate AI Engineering opportunities
 
-I develop end-to-end AI applications that combine
-Large Language Models, agentic workflows, retrieval
-systems and traditional Machine Learning.
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
+<img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C"/>
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white"/>
+<img alt="RAG" src="https://img.shields.io/badge/RAG-635BFF"/>
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"/>
+</p>
 
-My focus is on translating business requirements into
-reliable, explainable and maintainable AI solutions,
-with particular attention to system architecture,
-evaluation, testing and human oversight.
+I develop end-to-end AI applications that connect business requirements with LLM workflows, retrieval systems and machine learning. My portfolio focuses on evidence-grounded outputs, explainable decisions, typed APIs, testing and human oversight.
 
-## Technical Skills
+## Selected engineering projects
 
-**Generative AI & Agentic AI**  
-LangGraph · LangChain · Claude API · OpenAI API · RAG ·
-Tool Calling · Structured Outputs · Prompt Engineering
+### 01 · [ClaimFlow AI](https://github.com/shima-maleki/claimflow-ai)
+**Agentic AI · Insurance · Human-in-the-loop**
 
-**Machine Learning & Deep Learning**  
-Scikit-learn · PyTorch · Model Evaluation · Feature Engineering
+[![CI](https://github.com/shima-maleki/claimflow-ai/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shima-maleki/claimflow-ai/actions)
 
-**Backend & AI Infrastructure**  
-Python · FastAPI · Pydantic · ChromaDB · Qdrant ·
-SQLite · Streamlit
+Motor insurance claims assistant that extracts claim information, validates policy facts, retrieves relevant clauses and recommends coverage decisions for human review.
 
-**Software Engineering**  
-Git · Docker · Pytest · GitHub Actions · REST APIs · CI/CD
+- LangGraph conditional routing and persistent SQLite checkpoints.
+- Claude tool calling, Pydantic validation and clause-level RAG.
+- Deterministic checks, bounded retries, human overrides and audit trails.
 
-**Data Engineering & Analytics**  
-SQL · Pandas · NumPy · Power BI · Azure SQL
+**Evidence:** 297 documented offline tests, passing CI and a scripted-model demo. The current version awaits live-model evaluation, real-browser testing and Docker runtime verification.
 
-## Featured Project
+[Architecture](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/architecture.md) · [Evaluation status](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/evaluation-status.md) · [Source code](https://github.com/shima-maleki/claimflow-ai)
 
-### [ClaimFlow AI](https://github.com/shima-maleki/claimflow-ai)
+### 02 · [SupplyChainOracle](https://github.com/shima-maleki/SupplyChainOracle)
+**Applied AI · Risk intelligence · Full-stack development**
 
-**Agentic Insurance Claims Assistant**
+Supply chain risk assistant combining weather, news and trade signals with explainable risk scoring and source-grounded AI responses.
 
-An end-to-end AI application designed to support motor
-insurance claims handlers through evidence-based
-coverage recommendations and human oversight.
+- Multi-source ingestion, OpenAI embeddings and Qdrant retrieval.
+- FastAPI, Supabase and a React/TypeScript operational dashboard.
 
-**Engineering highlights**
+[Architecture and application previews](https://github.com/shima-maleki/SupplyChainOracle)
 
-- LangGraph workflow orchestration and conditional routing
-- LLM-based structured information extraction
-- Deterministic business rules and policy validation
-- RAG-based policy retrieval with clause-level citations
-- Persistent state management and checkpointing
-- Human-in-the-loop review and auditable decisions
-- Bounded retries and structured error handling
-- Automated testing and GitHub Actions CI
+### 03 · [ResearchOps AI](https://github.com/shima-maleki/researchops-ai-enterprise-agentic-rag-for-live-ai-paper-intelligence)
+**Agentic RAG · Research intelligence · Streaming LLM applications**
 
-**Technology stack**
+Research assistant for discovering and querying AI papers from arXiv, with semantic retrieval and source citations.
 
-Python | LangGraph | Claude | FastAPI | Pydantic |
-ChromaDB | SQLite | Streamlit | Docker | Pytest
+- Paper ingestion, OpenAI embeddings and Qdrant Cloud.
+- LangGraph RAG workflow, FastAPI streaming and React/TypeScript interface.
 
-**Project status**
+[Architecture and source code](https://github.com/shima-maleki/researchops-ai-enterprise-agentic-rag-for-live-ai-paper-intelligence)
 
-Portfolio MVP with 297 reported offline tests and
-passing GitHub Actions CI.
+### 04 · [Bike Demand Prediction](https://github.com/shima-maleki/Bike-Demand-Prediction-for-Smart-Cities)
+**Machine learning · Forecasting · MLOps**
 
-Evaluation methodology, architectural decisions and
-known limitations are documented in the repository.
+Bike rental demand forecasting project with time-series features, XGBoost and LightGBM models, MLflow experiment tracking, Airflow pipelines and a Streamlit dashboard.
 
-[Explore the project](https://github.com/shima-maleki/claimflow-ai)
+[Model documentation and dashboard previews](https://github.com/shima-maleki/Bike-Demand-Prediction-for-Smart-Cities)
 
-## Engineering Principles
+## Technical skills
 
-- Architecture-first development
-- Evidence-based and explainable AI
-- Deterministic rules where appropriate
-- Human oversight for consequential decisions
-- Modular and maintainable software design
-- Evaluation-driven improvement
-- Transparent documentation of limitations
+| Area | Tools and concepts |
+|---|---|
+| AI engineering | LangGraph, LangChain, Claude API, OpenAI API, tool calling, structured outputs |
+| Retrieval & evaluation | RAG, embeddings, ChromaDB, Qdrant, retrieval metrics, LLM evaluation |
+| Machine learning | Scikit-learn, PyTorch, feature engineering, model evaluation |
+| Application development | Python, FastAPI, Pydantic, REST APIs, Streamlit |
+| Engineering & data | Git, Pytest, Docker, GitHub Actions, SQL, SQLite, Pandas, NumPy |
 
 ## Education
 
-**MSc Applied Artificial Intelligence**  
-Cranfield University
+- **MSc Applied Artificial Intelligence**, Cranfield University, UK
+- **MBA**, Master of Business Administration
 
-**MBA — Master of Business Administration**
+## Connect
 
-## Current Focus
+Open to AI Engineering opportunities in the UK, particularly Generative AI, agentic workflows and applied machine learning.
 
-Enterprise AI applications, agentic workflows,
-LLM evaluation, AI reliability and production-oriented
-system design.
+[GitHub profile](https://github.com/shima-maleki)
