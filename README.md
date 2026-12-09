@@ -1,102 +1,46 @@
-# 👋 Hi, I'm Shima Maleki
+# Hi, I'm Shima Maleki 👋
 
-🎯 **Aspiring Data Analyst / Data Scientist**  
-🎓 MSc in Applied Data Science and AI | 🛠️ Freelance Data Analyst | 📊 Data Science Bootcamp Graduate  
+### AI Engineer | Generative AI | Agentic AI
 
----
+🎓 MSc in Applied Artificial Intelligence  
+📍 United Kingdom
 
-## 💡 About Me
+I build end-to-end AI applications with a focus on
+Agentic AI, Large Language Models, Retrieval-Augmented
+Generation (RAG), and reliable AI workflows.
 
-I'm a data-driven problem solver with a passion for transforming raw data into actionable insights. With hands-on experience in freelancing, internships, and academic research, I’m actively seeking junior roles in **Data Science** and **Data Analytics** where I can apply my skills in real-world business contexts.
+## 🛠️ Technical Skills
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## 📊 Project Portfolio
+## 🚀 Featured Project
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/shima-maleki/Sales_Data_Analysis_Power_BI" target="_blank">
-        <img src="./images/image2.png" width="400"/><br/>
-        <sub>
-          <strong>Sales Performance Dashboard</strong><br/>
-          Power BI | Interactive KPIs, revenue trends, and sales target tracking
-        </sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/shima-maleki/Vendor_Performance_Analysis" target="_blank">
-        <img src="./images/image3.png" width="400"/><br/>
-        <sub>
-          <strong>Vendor Performance Analysis</strong><br/>
-          Power BI | Segmentation, vendor ranking, and customer insights
-        </sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/shima-maleki/PowerBI-Customer-Churn-Analysis" target="_blank">
-        <img src="./images/portfolio1.png" width="400"/><br/>
-        <sub>
-          <strong>Telecom Customer Churn Analysis</strong><br/>
-          End-to-end ML pipeline & Power BI dashboard for churn prediction and retention strategy
-        </sub>
-      </a>
-    </td>
-  </tr>
-</table>
+### [ClaimFlow AI](https://github.com/shima-maleki/claimflow-ai)
 
+An agentic motor insurance claims assistant featuring:
 
+- LangGraph-based agentic workflows
+- Claude API and structured outputs
+- RAG and semantic search
+- Deterministic business validation
+- Human-in-the-loop decision-making
+- Automated testing and CI/CD
 
-## 🔧 Technical Skills
+## 🧠 Areas of Interest
 
-- **Languages & Tools:** Python, SQL, T-SQL, Power BI, Excel, Jupyter, Git  
-- **Libraries & Frameworks:** Pandas, NumPy, Scikit-learn, Seaborn, Matplotlib, DAX, Power Query  
-- **Cloud & Databases:** Azure SQL, AWS RDS, MySQL, PostgreSQL  
-- **Focus Areas:** Data Cleaning, EDA, Predictive Modeling, Feature Engineering, Visualization, Business Intelligence  
+- Generative AI and Agentic AI
+- LLM application development
+- Retrieval-Augmented Generation
+- Machine Learning and Deep Learning
+- AI evaluation and reliability
+- Enterprise AI system architecture
 
----
+## 🌱 Currently Focusing On
 
-## 💼 Experience Snapshot
-
-### 📊 Freelance Data Analyst (Feb 2025 – Present)
-- Built automated BI dashboards for small businesses, reducing reporting time by up to 60%
-- Helped clients uncover customer retention patterns, boosting repeat purchases by 12%
-
-### 📈 Data Analytics Intern – AI Core (Sep 2024 – Feb 2025)
-- Developed Power BI dashboards from Azure SQL & Excel to track KPIs and trends
-- Delivered insights that cut reporting time by 40% and improved stakeholder decision-making
-
----
-
-## 🎓 Education
-
-### Cranfield University – MSc in Applied Artificial Intelligence  
-Modules: Deep Learning, Statistical Learning, Computer Vision, Search & Optimisation, Data Visualisation  
-- **Thesis:** Object Detection in Aerial Images using YOLOv5  
-- **Group Project:** Heart Failure Detection in Dense Areas via Computer Vision
-
-### HyperionDev Data Science Bootcamp  
-Projects in Python, Pandas, SQL, Machine Learning, Data Visualisation, and Storytelling
-
----
-
-## 🏆 Certifications & Awards
-
-- AWS Machine Learning Nanodegree – Udacity  
-- Machine Learning Specialization – Stanford University  
-- AI Programming with Python – Udacity  
-- **Top 3 Capstone Project** – HyperionDev (380+ participants)  
-- **Certificate of Excellence** – Michael Kors  
-
----
-
-## 📫 Let’s Connect!
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/malekishima/)  
-- 💻 [Portfolio Website (coming soon)](#) 
-- 📬 shimamaleki95@yahoo.com  
-
----
-
-Thanks for stopping by! 🚀  
-Feel free to check out my [Projects](#) and ⭐️ any that resonate with you!
+Building reliable, explainable and maintainable AI systems
+for real-world business problems.
