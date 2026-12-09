@@ -1,46 +1,95 @@
-# Hi, I'm Shima Maleki 👋
+# Shima Maleki
 
-### AI Engineer | Generative AI | Agentic AI
+### AI Engineering | Generative AI | Agentic AI | LLM Applications
 
-🎓 MSc in Applied Artificial Intelligence  
-📍 United Kingdom
+MSc Applied Artificial Intelligence — Cranfield University  
+United Kingdom | Open to Junior and Graduate AI Engineering roles
 
-I build end-to-end AI applications with a focus on
-Agentic AI, Large Language Models, Retrieval-Augmented
-Generation (RAG), and reliable AI workflows.
+## About Me
 
-## 🛠️ Technical Skills
+I develop end-to-end AI applications that combine
+Large Language Models, agentic workflows, retrieval
+systems and traditional Machine Learning.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+My focus is on translating business requirements into
+reliable, explainable and maintainable AI solutions,
+with particular attention to system architecture,
+evaluation, testing and human oversight.
 
-## 🚀 Featured Project
+## Technical Skills
+
+**Generative AI & Agentic AI**  
+LangGraph · LangChain · Claude API · OpenAI API · RAG ·
+Tool Calling · Structured Outputs · Prompt Engineering
+
+**Machine Learning & Deep Learning**  
+Scikit-learn · PyTorch · Model Evaluation · Feature Engineering
+
+**Backend & AI Infrastructure**  
+Python · FastAPI · Pydantic · ChromaDB · Qdrant ·
+SQLite · Streamlit
+
+**Software Engineering**  
+Git · Docker · Pytest · GitHub Actions · REST APIs · CI/CD
+
+**Data Engineering & Analytics**  
+SQL · Pandas · NumPy · Power BI · Azure SQL
+
+## Featured Project
 
 ### [ClaimFlow AI](https://github.com/shima-maleki/claimflow-ai)
 
-An agentic motor insurance claims assistant featuring:
+**Agentic Insurance Claims Assistant**
 
-- LangGraph-based agentic workflows
-- Claude API and structured outputs
-- RAG and semantic search
-- Deterministic business validation
-- Human-in-the-loop decision-making
-- Automated testing and CI/CD
+An end-to-end AI application designed to support motor
+insurance claims handlers through evidence-based
+coverage recommendations and human oversight.
 
-## 🧠 Areas of Interest
+**Engineering highlights**
 
-- Generative AI and Agentic AI
-- LLM application development
-- Retrieval-Augmented Generation
-- Machine Learning and Deep Learning
-- AI evaluation and reliability
-- Enterprise AI system architecture
+- LangGraph workflow orchestration and conditional routing
+- LLM-based structured information extraction
+- Deterministic business rules and policy validation
+- RAG-based policy retrieval with clause-level citations
+- Persistent state management and checkpointing
+- Human-in-the-loop review and auditable decisions
+- Bounded retries and structured error handling
+- Automated testing and GitHub Actions CI
 
-## 🌱 Currently Focusing On
+**Technology stack**
 
-Building reliable, explainable and maintainable AI systems
-for real-world business problems.
+Python | LangGraph | Claude | FastAPI | Pydantic |
+ChromaDB | SQLite | Streamlit | Docker | Pytest
+
+**Project status**
+
+Portfolio MVP with 297 reported offline tests and
+passing GitHub Actions CI.
+
+Evaluation methodology, architectural decisions and
+known limitations are documented in the repository.
+
+[Explore the project](https://github.com/shima-maleki/claimflow-ai)
+
+## Engineering Principles
+
+- Architecture-first development
+- Evidence-based and explainable AI
+- Deterministic rules where appropriate
+- Human oversight for consequential decisions
+- Modular and maintainable software design
+- Evaluation-driven improvement
+- Transparent documentation of limitations
+
+## Education
+
+**MSc Applied Artificial Intelligence**  
+Cranfield University
+
+**MBA — Master of Business Administration**
+
+## Current Focus
+
+Enterprise AI applications, agentic workflows,
+LLM evaluation, AI reliability and production-oriented
+system design.
