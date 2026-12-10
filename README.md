@@ -24,33 +24,33 @@ Supports motor insurance claims handlers with evidence-based coverage recommenda
 
 [Architecture](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/architecture.md) · [Design decisions](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/decisions-d1-d7.md) · [Evaluation status](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/evaluation-status.md)
 
-### [SupplyChainOracle](https://github.com/shima-maleki/SupplyChainOracle) — AI risk intelligence
+### [SupplyChainOracle](https://github.com/shima-maleki/supplychain-oracle) — AI risk intelligence
 
 Combines weather, news and trade signals to support explainable supply chain risk assessment and source-grounded answers.
 
 - Multi-source ingestion, OpenAI embeddings and Qdrant retrieval.
 - FastAPI, Supabase and React/TypeScript dashboard.
 
-[Architecture and application previews](https://github.com/shima-maleki/SupplyChainOracle)
+[Architecture and application previews](https://github.com/shima-maleki/supplychain-oracle)
 
-### [ResearchOps AI](https://github.com/shima-maleki/researchops-ai-enterprise-agentic-rag-for-live-ai-paper-intelligence) — Agentic research assistant
+### [ResearchOps AI](https://github.com/shima-maleki/researchops-rag) — RAG research assistant
 
 Discovers and retrieves AI research papers from arXiv and generates source-grounded responses.
 
 - Paper ingestion, semantic search and Qdrant Cloud.
-- LangGraph RAG workflow, FastAPI streaming and React/TypeScript interface.
+- LangGraph RAG workflow with conditional routing, FastAPI streaming and React/TypeScript interface.
 
-[Architecture and implementation](https://github.com/shima-maleki/researchops-ai-enterprise-agentic-rag-for-live-ai-paper-intelligence)
+[Architecture and implementation](https://github.com/shima-maleki/researchops-rag)
 
-### [Bike Demand Prediction](https://github.com/shima-maleki/Bike-Demand-Prediction-for-Smart-Cities) — ML forecasting and MLOps
+### [Bike Demand Prediction](https://github.com/shima-maleki/bike-demand-prediction) — ML forecasting and MLOps
 
 Forecasts bike rental demand using time-series features, XGBoost and LightGBM, with MLflow experiment tracking, Airflow pipelines and a Streamlit dashboard.
 
-[Model documentation and dashboard previews](https://github.com/shima-maleki/Bike-Demand-Prediction-for-Smart-Cities)
+[Model documentation and dashboard previews](https://github.com/shima-maleki/bike-demand-prediction)
 
 ## Application preview
 
-[![SupplyChainOracle risk dashboard](https://raw.githubusercontent.com/shima-maleki/SupplyChainOracle/main/static/dashboard.png)](https://github.com/shima-maleki/SupplyChainOracle)
+[![SupplyChainOracle risk dashboard](https://raw.githubusercontent.com/shima-maleki/supplychain-oracle/main/static/dashboard.png)](https://github.com/shima-maleki/supplychain-oracle)
 
 *SupplyChainOracle — risk intelligence dashboard. See the project repository for architecture and setup.*
 
