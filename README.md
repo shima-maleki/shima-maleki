@@ -10,6 +10,8 @@ I develop AI applications that connect business requirements with LLM workflows,
 
 ## Selected projects
 
+**Start here:** [ClaimFlow AI offline demo](https://github.com/shima-maleki/claimflow-ai#quick-start) · [Architecture](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/architecture.md) · [Evaluation evidence](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/evaluation-status.md)
+
 ### [ClaimFlow AI](https://github.com/shima-maleki/claimflow-ai) — Agentic insurance claims assistant
 
 [![CI](https://github.com/shima-maleki/claimflow-ai/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shima-maleki/claimflow-ai/actions)
@@ -64,9 +66,9 @@ Forecasts bike rental demand using time-series features, XGBoost and LightGBM, w
 |---|---|
 | LLM & agentic systems | LangGraph, LangChain, Claude API, OpenAI API, tool calling, structured outputs |
 | RAG & evaluation | Embeddings, semantic search, ChromaDB, Qdrant, retrieval metrics, LLM evaluation |
-| Machine learning | Scikit-learn, PyTorch, feature engineering, model evaluation |
+| Machine learning | Scikit-learn, PyTorch, XGBoost, LightGBM, feature engineering, model evaluation |
 | Application engineering | Python, FastAPI, Pydantic, REST APIs, Streamlit |
-| Engineering & data | Git, Pytest, Docker, GitHub Actions, SQL, SQLite, Pandas, NumPy |
+| Engineering & data | Git, Pytest, Docker, GitHub Actions, MLflow, Airflow, SQL, SQLite, Pandas, NumPy |
 
 ## Engineering focus
 
