@@ -4,7 +4,7 @@
 
 **MSc Applied Artificial Intelligence — Cranfield University | MBA**
 
-United Kingdom · Open to AI Engineering roles
+United Kingdom · Open to AI Engineering roles · [LinkedIn](https://www.linkedin.com/in/malekishima/)
 
 I develop AI applications that connect business requirements with LLM workflows, retrieval systems and machine learning. My engineering focus is on grounded responses, reliable workflows, explainable decisions and human oversight.
 
@@ -22,6 +22,10 @@ Supports motor insurance claims handlers with evidence-based coverage recommenda
 
 **Engineering evidence:** 297 documented offline tests, passing CI and a scripted-model demo. Live-model evaluation, real-browser testing and Docker runtime verification remain outstanding for the current version.
 
+**Design trade-off:** deterministic rules handle verifiable facts; the LLM interprets claim evidence; a human retains final authority.
+
+[Try the offline demo (no API key)](https://github.com/shima-maleki/claimflow-ai#quick-start)
+
 [Architecture](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/architecture.md) · [Design decisions](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/decisions-d1-d7.md) · [Evaluation status](https://github.com/shima-maleki/claimflow-ai/blob/main/docs/evaluation-status.md)
 
 ### [SupplyChainOracle](https://github.com/shima-maleki/supplychain-oracle) — AI risk intelligence
@@ -38,7 +42,7 @@ Combines weather, news and trade signals to support explainable supply chain ris
 Discovers and retrieves AI research papers from arXiv and generates source-grounded responses.
 
 - Paper ingestion, semantic search and Qdrant Cloud.
-- LangGraph RAG workflow with conditional routing, FastAPI streaming and React/TypeScript interface.
+- LangGraph RAG workflow with conditional routing for non-streaming requests; separate FastAPI streaming path and React/TypeScript interface.
 
 [Architecture and implementation](https://github.com/shima-maleki/researchops-rag)
 
